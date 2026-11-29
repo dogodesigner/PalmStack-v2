@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#66447d">
+  <meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="theme-color" content="#66447d">
   <meta name="description" content="بالم ستاك — تحدّي أربع قطع على خط واحد، بتصميم ورسوم دانة التميمي.">
   <title>بالم ستاك | Palm Stack</title>
   <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./styles.css">
-  <link rel="stylesheet" href="./retro.css?v=8">
+  <link rel="stylesheet" href="./retro.css?v=8.1">
   <script defer src="./bootstrap.js?v=8"></script>
 </head>
 <body>
@@ -19,7 +19,7 @@
   <div class="app-shell">
     <header class="app-header">
       <h1 class="wordmark"><img src="./assets/wordmark.png" alt="بالم ستاك — Palm Stack" width="1000" height="398"></h1>
-      <div class="header-actions">
+      <div class="header-actions"><button id="fullscreen-toggle" class="button button--quiet" type="button" aria-label="ملء الشاشة" title="ملء الشاشة"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M8 3H3v5M16 3h5v5M21 16v5h-5M3 16v5h5"/></svg></button>
         <button id="leaderboard-button" disabled class="button button--quiet" type="button">لوحة الصدارة</button>
         <button id="sound-toggle" disabled class="button button--quiet" type="button" aria-pressed="true" title="الصوت والموسيقى" aria-label="الصوت والموسيقى"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d='M9 18V5l12-2v13M9 18a3 2 0 1 1-6 0 3 2 0 1 1 6 0M21 16a3 2 0 1 1-6 0 3 2 0 1 1 6 0'/></svg></button>
       </div>
@@ -100,7 +100,7 @@
             <div class="arcade-label" aria-hidden="true"><span><i></i>CONNECT 4</span><span>7 × 6</span></div><p id="board-help" class="board-help">اختاري عمودك</p>
             <div id="board-shell" class="board-shell" dir="ltr">
               <div class="preview-track"><span id="coin-preview" class="coin-preview" hidden></span></div><div id="column-controls" class="column-controls" role="group" aria-label="اختاري عمودًا" aria-describedby="board-help"></div>
-              <div id="game-board" class="game-board" role="table" aria-label="لوحة من ستة صفوف وسبعة أعمدة"></div><div class="retro-controls" dir="ltr"><button id="move-left" type="button" aria-label="يسار">◀</button><button id="move-drop" type="button">إسقاط ▼</button><button id="move-right" type="button" aria-label="يمين">▶</button></div>
+              <div id="game-board" class="game-board" role="table" aria-label="لوحة من ستة صفوف وسبعة أعمدة"></div><div class="retro-controls" dir="ltr"><button id="move-left" type="button" aria-label="يسار"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button><button id="move-drop" type="button">إسقاط ▼</button><button id="move-right" type="button" aria-label="يمين"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button></div>
               <div id="celebration-layer" class="celebration-layer" aria-hidden="true"></div>
             </div>
             <div class="player-legend">
@@ -187,5 +187,5 @@
     <p class="field-help">أفضل فوز لكل لاعبة في كل فئة. نتائج «بسيط» الجديدة منفصلة عن النسخة السابقة.</p>
     <p id="storage-notice" class="notice" role="status" hidden>التخزين المحلي غير متاح.</p>
   </dialog>
-</body>
+<dialog id="fullscreen-help"><h2>عرض بملء الشاشة</h2><p>من Safari اضغطي المشاركة ثم إضافة إلى الشاشة الرئيسية وافتحي اللعبة من الأيقونة الجديدة.</p><button class="button button--primary" onclick="this.closest('dialog').close()">تمام</button></dialog><script>(()=>{const b=document.getElementById('fullscreen-toggle'),d=document.documentElement,h=document.getElementById('fullscreen-help');b.addEventListener('click',async()=>{try{if(document.fullscreenElement||document.webkitFullscreenElement){await (document.exitFullscreen||document.webkitExitFullscreen).call(document);}else{const f=d.requestFullscreen||d.webkitRequestFullscreen;if(!f){h.showModal();return;}await f.call(d);}}catch{h.showModal();}});})();</script></body>
 </html>

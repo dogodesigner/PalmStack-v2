@@ -17,7 +17,7 @@
     retry.hidden = false;
   }, 12000);
   for(const id of ["boot-progress","startup-progress"]) byId(id).value=45;
-  import("./game.js?v=8").then(() => {
+  import("./game.js?v=8.5").then(() => {
     clearTimeout(slowLoad);
     for(const id of ["boot-progress","startup-progress"]) byId(id).value=100;
     document.querySelector(".arcade-boot").hidden=true;

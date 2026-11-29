@@ -2,7 +2,7 @@ import {
   ROWS, COLS, EMPTY, HUMAN, COMPUTER,
   createBoard, getOpenRow, getGameResult, makeMove,
 } from "./rules.js";
-import { LEVELS, MEDIA, COPY } from "./config.js";
+import { LEVELS, MEDIA, COPY } from "./config.js?v=8.5";
 import { cleanName, createStore, RECORDS_KEY } from "./storage.js?v=8";
 
 import { SoundBank } from "./audio.js";

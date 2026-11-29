@@ -23,7 +23,7 @@ export const AUDIO = Object.freeze({
 });
 
 export const COPY = Object.freeze({
-  humanWin: "تستاهلين الورد!",
+  humanWin: "التاج يليق فيك!",
   humanWinMessage: "غلبتِ الكمبيوتر!",
   computerWin: "الجولة للكمبيوتر",
   computerWinMessage: "جربي مرة ثانية!",
